@@ -24,7 +24,7 @@ Build a modular platform that connects information sources with data processing 
 
 ## Development Status
 
-<text>🚧 Early development — architecture and foundational setup.</text>
+🚧 Early development — architecture and foundational setup.
 
 WebLens is being built incrementally as a learning and development project.
 
